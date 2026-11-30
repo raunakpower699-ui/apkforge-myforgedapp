@@ -1,0 +1,27 @@
+EVENT: onCreate
+  set title to "Device Forwarder"
+  show permission status cards
+  show buttons:
+    Request SMS Permission
+    Open Notification Access
+    Start Test Mode
+    Stop Test Mode
+
+EVENT: Request SMS Permission
+  request READ_SMS
+  request RECEIVE_SMS
+  request POST_NOTIFICATIONS
+
+EVENT: Open Notification Access
+  open Android Settings ACTION_NOTIFICATION_LISTENER_SETTINGS
+
+EVENT: Start Test Mode
+  if required permissions/access are present:
+      set local variable monitoringEnabled = true
+      update status text to "Test monitoring enabled"
+  else:
+      show "Required access is not enabled"
+
+EVENT: Stop Test Mode
+  set monitoringEnabled = false
+  update status text to "Stopped"

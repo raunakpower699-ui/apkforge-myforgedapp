@@ -1,0 +1,9 @@
+{
+  "project_name": "Device Forwarder Safe",
+  "package_name": "com.example.deviceforwarder",
+  "min_sdk": 26,
+  "target_sdk": "latest",
+  "ui": "Material",
+  "backend": "Firebase",
+  "telegram_content_forwarding": false
+}

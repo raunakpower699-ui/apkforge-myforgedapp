@@ -1,0 +1,15 @@
+1. First launch
+2. Permission explanation shown
+3. SMS permission denied
+4. SMS permission granted
+5. Notification Access disabled
+6. Notification Access enabled
+7. Start test mode
+8. Stop test mode
+9. Firebase unavailable
+10. Firebase reconnect
+11. Invalid HTTP website rejected
+12. HTTPS allowlisted website opens
+13. Unauthorized Telegram management request rejected
+14. Local monitoring stopped
+15. Verify no SMS/notification content is transmitted

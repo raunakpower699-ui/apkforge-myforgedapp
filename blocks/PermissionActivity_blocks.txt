@@ -1,0 +1,11 @@
+Show an explanation before each Android permission request.
+
+SMS:
+  explain that SMS access is sensitive
+  request only after the user taps the permission button
+
+Notification Access:
+  explain that Android Settings controls this access
+  open ACTION_NOTIFICATION_LISTENER_SETTINGS
+
+Never auto-click Settings controls or hide the monitoring state.

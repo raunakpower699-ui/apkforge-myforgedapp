@@ -1,0 +1,5 @@
+Accept HTTPS URL only.
+Reject non-HTTPS URLs.
+Use an explicit approved-domain allowlist.
+Do not add JavaScript interfaces unless strictly required.
+Show a load-error message if navigation fails.
